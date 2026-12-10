@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-09T19:32:33.005Z",
+  "lastRun": "2026-12-10T21:31:33.888Z",
   "totalPlatforms": 42,
   "summary": {
     "live": 24,
@@ -9,340 +9,340 @@
     "error": 6
   },
   "results": {
-    "mercor": {
-      "status": "error",
-      "httpStatus": 403,
-      "responseTimeMs": 35,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:19.671Z",
-      "url": "https://work.mercor.com/explore"
-    },
     "remotasks": {
       "status": "error",
       "httpStatus": 403,
-      "responseTimeMs": 43,
+      "responseTimeMs": 97,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:19.678Z",
+      "lastChecked": "2026-12-10T21:31:19.637Z",
       "url": "https://www.remotasks.com"
-    },
-    "dataannotation": {
-      "status": "live",
-      "httpStatus": 200,
-      "responseTimeMs": 47,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:19.687Z",
-      "url": "https://www.dataannotation.tech"
     },
     "scale": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 60,
+      "responseTimeMs": 101,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:19.696Z",
+      "lastChecked": "2026-12-10T21:31:19.642Z",
       "url": "https://scale.com/careers"
+    },
+    "mercor": {
+      "status": "error",
+      "httpStatus": 403,
+      "responseTimeMs": 102,
+      "hasExpectedContent": false,
+      "lastChecked": "2026-12-10T21:31:19.643Z",
+      "url": "https://work.mercor.com/explore"
+    },
+    "dataannotation": {
+      "status": "live",
+      "httpStatus": 200,
+      "responseTimeMs": 143,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:19.687Z",
+      "url": "https://www.dataannotation.tech"
     },
     "outlier": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 131,
+      "responseTimeMs": 64,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:19.870Z",
+      "lastChecked": "2026-12-10T21:31:19.698Z",
       "url": "https://app.outlier.ai/en/expert/opportunities"
-    },
-    "telus": {
-      "status": "error",
-      "httpStatus": 403,
-      "responseTimeMs": 26,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:20.898Z",
-      "url": "https://www.telusdigital.com/careers"
-    },
-    "appen": {
-      "status": "live",
-      "httpStatus": 200,
-      "responseTimeMs": 43,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:21.004Z",
-      "url": "https://appen.com"
     },
     "micro1": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 41,
+      "responseTimeMs": 52,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:21.005Z",
+      "lastChecked": "2026-12-10T21:31:20.979Z",
       "url": "https://www.micro1.ai/jobs"
+    },
+    "appen": {
+      "status": "live",
+      "httpStatus": 200,
+      "responseTimeMs": 90,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:21.025Z",
+      "url": "https://appen.com"
     },
     "surge": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 55,
+      "responseTimeMs": 102,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:21.044Z",
+      "lastChecked": "2026-12-10T21:31:21.052Z",
       "url": "https://www.surgehq.ai"
+    },
+    "telus": {
+      "status": "live",
+      "httpStatus": 200,
+      "responseTimeMs": 595,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:21.304Z",
+      "url": "https://www.telusdigital.com/careers"
     },
     "mindrift": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 498,
+      "responseTimeMs": 753,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:21.729Z",
+      "lastChecked": "2026-12-10T21:31:21.954Z",
       "url": "https://mindrift.ai/apply"
+    },
+    "welocalize": {
+      "status": "error",
+      "httpStatus": 404,
+      "responseTimeMs": 102,
+      "hasExpectedContent": false,
+      "lastChecked": "2026-12-10T21:31:23.063Z",
+      "url": "https://www.welocalize.com/careers"
     },
     "rws": {
       "status": "error",
       "httpStatus": 202,
-      "responseTimeMs": 28,
+      "responseTimeMs": 155,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:22.761Z",
+      "lastChecked": "2026-12-10T21:31:23.113Z",
       "url": "https://www.rws.com/careers"
     },
     "alignerr": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 40,
+      "responseTimeMs": 139,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:22.806Z",
+      "lastChecked": "2026-12-10T21:31:23.203Z",
       "url": "https://alignerr.com"
-    },
-    "welocalize": {
-      "status": "error",
-      "httpStatus": 404,
-      "responseTimeMs": 638,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:23.373Z",
-      "url": "https://www.welocalize.com/careers"
-    },
-    "oneforma": {
-      "status": "live",
-      "httpStatus": 200,
-      "responseTimeMs": 617,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:23.469Z",
-      "url": "https://www.oneforma.com"
     },
     "lxt": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 928,
+      "responseTimeMs": 420,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:23.665Z",
+      "lastChecked": "2026-12-10T21:31:23.577Z",
       "url": "https://www.lxt.ai"
+    },
+    "oneforma": {
+      "status": "live",
+      "httpStatus": 200,
+      "responseTimeMs": 536,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:23.620Z",
+      "url": "https://www.oneforma.com"
     },
     "xai": {
       "status": "error",
       "httpStatus": 403,
-      "responseTimeMs": 35,
+      "responseTimeMs": 42,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:24.701Z",
+      "lastChecked": "2026-12-10T21:31:24.667Z",
       "url": "https://x.ai/careers"
     },
     "transperfect": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 20,
+      "responseTimeMs": 11,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:24.721Z",
+      "lastChecked": "2026-12-10T21:31:24.733Z",
       "url": "https://www.transperfect.com/careers"
     },
     "openai": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 79,
+      "responseTimeMs": 105,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:24.789Z",
+      "lastChecked": "2026-12-10T21:31:24.769Z",
       "url": "https://openai.com/careers"
-    },
-    "deepmind": {
-      "status": "changed",
-      "httpStatus": 200,
-      "responseTimeMs": 132,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:24.931Z",
-      "url": "https://deepmind.google/careers"
     },
     "anthropic": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 133,
+      "responseTimeMs": 140,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:24.958Z",
+      "lastChecked": "2026-12-10T21:31:24.927Z",
       "url": "https://www.anthropic.com/jobs"
+    },
+    "deepmind": {
+      "status": "changed",
+      "httpStatus": 200,
+      "responseTimeMs": 245,
+      "hasExpectedContent": false,
+      "lastChecked": "2026-12-10T21:31:25.214Z",
+      "url": "https://deepmind.google/careers"
     },
     "clickworker": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 137,
+      "responseTimeMs": 156,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:26.099Z",
+      "lastChecked": "2026-12-10T21:31:26.376Z",
       "url": "https://www.clickworker.com"
-    },
-    "mturk": {
-      "status": "live",
-      "httpStatus": 200,
-      "responseTimeMs": 144,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:26.104Z",
-      "url": "https://www.mturk.com/worker"
     },
     "cohere": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 174,
+      "responseTimeMs": 195,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:26.139Z",
+      "lastChecked": "2026-12-10T21:31:26.533Z",
       "url": "https://cohere.com/careers"
     },
-    "toloka": {
-      "status": "changed",
+    "mturk": {
+      "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 528,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:27.024Z",
-      "url": "https://toloka.ai"
+      "responseTimeMs": 347,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:26.564Z",
+      "url": "https://www.mturk.com/worker"
     },
     "meta": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 249,
+      "responseTimeMs": 411,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:27.063Z",
+      "lastChecked": "2026-12-10T21:31:27.444Z",
       "url": "https://www.metacareers.com"
+    },
+    "toloka": {
+      "status": "changed",
+      "httpStatus": 200,
+      "responseTimeMs": 760,
+      "hasExpectedContent": false,
+      "lastChecked": "2026-12-10T21:31:27.695Z",
+      "url": "https://toloka.ai"
     },
     "pareto": {
       "status": "down",
       "httpStatus": 0,
-      "responseTimeMs": 82,
+      "responseTimeMs": 79,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-09T19:32:28.148Z",
+      "lastChecked": "2026-12-10T21:31:28.777Z",
       "url": "https://pareto.ai/careers"
     },
     "prolific": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 107,
+      "responseTimeMs": 110,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:28.173Z",
+      "lastChecked": "2026-12-10T21:31:28.810Z",
       "url": "https://www.prolific.com"
     },
-    "braintrust": {
-      "status": "changed",
-      "httpStatus": 200,
-      "responseTimeMs": 84,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:28.305Z",
-      "url": "https://app.usebraintrust.com"
+    "taskverse": {
+      "status": "error",
+      "httpStatus": 403,
+      "responseTimeMs": 121,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:28.817Z",
+      "url": "https://taskverse.com"
     },
     "abaka": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 448,
+      "responseTimeMs": 193,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:28.577Z",
+      "lastChecked": "2026-12-10T21:31:28.912Z",
       "url": "https://www.abaka.ai/careers"
     },
-    "taskverse": {
-      "status": "live",
+    "braintrust": {
+      "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 313,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:28.672Z",
-      "url": "https://taskverse.com"
-    },
-    "stellar": {
-      "status": "live",
-      "httpStatus": 200,
-      "responseTimeMs": 45,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:29.718Z",
-      "url": "https://joinstellar.ai"
+      "responseTimeMs": 123,
+      "hasExpectedContent": false,
+      "lastChecked": "2026-12-10T21:31:29.009Z",
+      "url": "https://app.usebraintrust.com"
     },
     "sme": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 46,
+      "responseTimeMs": 90,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:29.720Z",
+      "lastChecked": "2026-12-10T21:31:30.100Z",
       "url": "https://smecareers.com"
-    },
-    "turing": {
-      "status": "changed",
-      "httpStatus": 200,
-      "responseTimeMs": 76,
-      "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:29.750Z",
-      "url": "https://www.turing.com/jobs"
     },
     "welo": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 93,
+      "responseTimeMs": 114,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:29.774Z",
+      "lastChecked": "2026-12-10T21:31:30.129Z",
       "url": "https://welodata.ai"
     },
     "cloudfactory": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 113,
+      "responseTimeMs": 187,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:29.792Z",
+      "lastChecked": "2026-12-10T21:31:30.205Z",
       "url": "https://www.cloudfactory.com"
+    },
+    "turing": {
+      "status": "changed",
+      "httpStatus": 200,
+      "responseTimeMs": 204,
+      "hasExpectedContent": false,
+      "lastChecked": "2026-12-10T21:31:30.216Z",
+      "url": "https://www.turing.com/jobs"
+    },
+    "stellar": {
+      "status": "live",
+      "httpStatus": 200,
+      "responseTimeMs": 297,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:30.307Z",
+      "url": "https://joinstellar.ai"
+    },
+    "opentrain": {
+      "status": "live",
+      "httpStatus": 200,
+      "responseTimeMs": 89,
+      "hasExpectedContent": true,
+      "lastChecked": "2026-12-10T21:31:31.413Z",
+      "url": "https://www.opentrain.ai"
     },
     "sama": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 62,
+      "responseTimeMs": 106,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:30.857Z",
+      "lastChecked": "2026-12-10T21:31:31.417Z",
       "url": "https://www.sama.com"
     },
     "handshake": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 94,
+      "responseTimeMs": 103,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:30.895Z",
+      "lastChecked": "2026-12-10T21:31:31.424Z",
       "url": "https://joinhandshake.com"
-    },
-    "opentrain": {
-      "status": "live",
-      "httpStatus": 200,
-      "responseTimeMs": 78,
-      "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:30.917Z",
-      "url": "https://www.opentrain.ai"
     },
     "imerit": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 79,
+      "responseTimeMs": 81,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:31.129Z",
+      "lastChecked": "2026-12-10T21:31:31.589Z",
       "url": "https://imerit.net"
     },
     "innodata": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 311,
+      "responseTimeMs": 427,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:31.899Z",
+      "lastChecked": "2026-12-10T21:31:32.484Z",
       "url": "https://www.innodata.com"
     },
     "hive": {
       "status": "changed",
       "httpStatus": 200,
-      "responseTimeMs": 16,
+      "responseTimeMs": 57,
       "hasExpectedContent": false,
-      "lastChecked": "2026-12-09T19:32:32.918Z",
+      "lastChecked": "2026-12-10T21:31:33.544Z",
       "url": "https://thehive.ai"
     },
     "pangram": {
       "status": "live",
       "httpStatus": 200,
-      "responseTimeMs": 23,
+      "responseTimeMs": 228,
       "hasExpectedContent": true,
-      "lastChecked": "2026-12-09T19:32:33.005Z",
+      "lastChecked": "2026-12-10T21:31:33.888Z",
       "url": "https://www.pangramlabs.com"
     }
   }
